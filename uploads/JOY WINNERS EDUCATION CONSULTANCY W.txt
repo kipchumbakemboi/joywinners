@@ -1,0 +1,357 @@
+JOY WINNERS EDUCATION CONSULTANCY WEBSITE STRUCTURE
+1. HOME PAGE
+The homepage should immediately communicate trust, professionalism and global opportunities.
+Sections
+Hero Section
+	Large banner slideshow
+	Call-to-action buttons:
+	Apply Now
+	Book Consultation
+	Upcoming Events
+Introduction
+Brief overview of Joy Winners Education Consultancy.
+Why Choose Joy Winners?
+	Licensed Consultants
+	Global University Partners
+	Visa Guidance
+	Scholarship Assistance
+	High Success Rate
+Popular Study Destinations
+Cards displaying:
+	United Kingdom
+	United States
+	Germany
+	Ireland
+	New Zealand
+	Canada
+	Australia
+Upcoming Events Preview
+Display next 3 events.
+Success Stories
+Student testimonials.
+Partner Universities
+University logos carousel.
+Contact Section
+	WhatsApp
+	Email
+	Phone
+	Contact Form
+2. ABOUT US
+	Company Profile
+	Mission
+	Vision
+	Core Values
+	CEO / Director Message
+	Our Team
+	Accreditation & Partnerships
+
+3. STUDY DESTINATIONS
+This becomes one of the most important modules.
+Destination Categories
+	Study in Canada
+Contains:
+	Overview
+	Cost of Living
+	Tuition Fees
+	Visa Requirements
+	Scholarships
+	Universities
+	Study in Australia
+	Study in UK
+	Study in USA
+	Study in Germany
+	Study in Ireland
+	Study in New Zealand
+
+
+4. UNIVERSITIES MODULE
+Each university should have its own profile page.
+University Information
+	University Name
+	Country
+	Ranking
+	Courses Offered
+	Tuition Fees
+	Entry Requirements
+	Scholarships Available
+	Website Link
+	Apply Button
+Filters
+Search by:
+	Country
+	Course
+	Tuition Range
+	Scholarship Availability
+5. SERVICES PAGE
+	Educational Services
+	Course Selection Guidance
+	Career Counseling
+	University Applications
+	Scholarship Assistance
+	Student Visa Processing
+	English Language Test Booking
+ 	Supported tests:
+	IELTS
+	PTE
+	TOEFL
+	Duo lingo
+	Accommodation Assistance
+	Airport Pickup Services
+	Pre-Departure Briefing
+	Post-Arrival Support
+
+6. SCHOLARSHIPS PAGE
+Dedicated scholarship portal.
+Scholarship Categories
+	Fully Funded
+	Partial Scholarships
+	Government Scholarships
+	University Scholarships
+Scholarship Details
+	Eligibility
+	Deadline
+	Country
+	University
+	Application Link
+7. EVENTS MANAGEMENT MODULE
+	Event Types
+	Education Fairs
+	University Visits
+	Visa Seminars
+	Scholarship Webinars
+	Career Guidance Sessions
+Event Page
+Each event contains:
+	Event Title
+	Event Banner
+	Event Date
+	Time
+	Venue
+	Registration Link
+	Description
+	Featured Universities
+Event Registration Form
+	Student can register directly.
+
+
+
+8. NEWS & BLOGS
+Admin publishes articles.
+Categories:
+	Visa Updates
+	Study Abroad News
+	Scholarship News
+	Immigration News
+	Student Success Stories
+9. SUCCESS STORIES
+Dedicated section showcasing:
+	Student Name
+	Destination Country
+	University
+	Testimonial
+	Photo
+
+10. FAQs
+Grouped into:
+	Applications
+	Scholarships
+	Visas
+	Accommodation
+	Travel
+11. CONTACT US
+	Branch Information
+	Google Maps
+	WhatsApp Integration
+	Contact Form
+	Social Media Links
+12. STUDENT APPLICATION PORTAL
+Students can:
+	Create Account
+	Submit Application
+	Upload Documents
+	Track Progress
+	Receive Updates
+Required Documents:
+	Passport
+	Academic Certificates
+	CV
+	English Test Results
+SUPER ADMIN DASHBOARD
+Dashboard Overview
+Displays:
+	Total Students
+	Total Applications
+	Total Countries
+	Total Universities
+	Total Scholarships
+	Total Events
+	Total News Articles
+Countries Management
+	Add Country
+	Edit Country
+	Delete Country
+	Upload Flag
+	Upload Banner
+	Manage Universities
+	Manage Scholarships
+Universities Management
+	Add University
+	Edit University
+	Delete University
+	Assign Country
+	Upload Logo
+	Upload Brochure
+Events Management
+	Create Event
+	Edit Event
+	Change Date
+	Update Venue
+	Upload Poster
+	Delete Event
+	Close Registration
+Scholarships Management
+	Add Scholarship
+	Edit Scholarship
+	Delete Scholarship
+	Update Deadline
+	Assign University
+	Assign Country
+News Management
+	Add News
+	Edit News
+	Delete News
+	Publish Blog
+Student Applications
+	View Applications
+	Approve Applications
+	Reject Applications
+	Request Documents
+	Track Progress
+Website Content Management
+Admin can update:
+	Homepage Banners
+	About Us Content
+	Contact Details
+	WhatsApp Number
+	Email Address
+	Social Media Links
+	Partner Logos
+
+
+
+
+
+
+
+
+
+
+
+ 
+DATABASE DESIGN
+Admin Table
+admins
+id
+username
+email
+password_hash
+last_login
+created_at
+Countries
+countries
+id
+name
+slug
+flag_image
+banner_image
+description
+created_at
+Universities
+universities
+id
+country_id
+name
+ranking
+website
+logo
+description
+created_at
+Scholarships
+scholarships
+id
+country_id
+university_id
+title
+description
+deadline
+amount
+created_at
+
+
+
+
+Events
+events
+id
+title
+description
+event_date
+event_time
+venue
+banner
+registration_link
+status
+created_at
+Students
+students
+id
+full_name
+email
+phone
+country
+created_at
+Applications
+applications
+id
+student_id
+country_id
+university_id
+status
+remarks
+created_at
+News
+news
+id
+title
+content
+image
+created_at
+Contacts
+contacts
+id
+name
+email
+phone
+message
+created_at
+ 
+ 
+Recommended Technology Stack
+Frontend
+	HTML5
+	CSS3
+	Bootstrap 5
+	JavaScript
+Backend
+	Flask (Python)
+Database
+	PostgreSQL
+	My SQL
+Deployment
+	Render
+Storage
+	Cloudinary (images, posters, university logos)
+Authentication
+	Flask-Login
+	Single Super Admin Access
+
